@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="divinedogs"
+version="1.0.0"
+displayName="Caes Divinos"
+description='''
+Talisma que invoca dois caes divinos (um branco e um preto) para lutar ao seu lado.
+'''
+
+[[dependencies.divinedogs]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.divinedogs]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

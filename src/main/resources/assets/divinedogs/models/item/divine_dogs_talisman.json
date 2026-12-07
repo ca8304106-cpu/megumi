@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "divinedogs:item/divine_dogs_talisman"
+  }
+}

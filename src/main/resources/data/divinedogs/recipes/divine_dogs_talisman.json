@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:bone" },
+    { "item": "minecraft:bone" },
+    { "item": "minecraft:black_dye" },
+    { "item": "minecraft:white_dye" },
+    { "item": "minecraft:amethyst_shard" }
+  ],
+  "result": { "item": "divinedogs:divine_dogs_talisman" }
+}
